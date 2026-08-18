@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="https://aureavellune.lat/icon-192.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Áurea Vellune · Studio de Beleza</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <!-- Cursor Magnético (Lente) -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-lens">
+      <span class="cursor-text">EXPLORAR</span>
+    </div>
+
+    <!-- Navegação -->
+    <nav class="navbar split-reveal">
+      <div class="nav-brand">Á · V</div>
+      <div class="nav-links">
+        <a href="#servicos" class="magnetic" data-strength="20">Serviços</a>
+        <a href="#especialistas" class="magnetic" data-strength="20">O Estúdio</a>
+      </div>
+      <button class="btn-primary nav-cta magnetic" data-strength="40">Agendar Horário</button>
+    </nav>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="hero-bg">
+          <video class="hero-video" autoplay loop muted playsinline poster="https://images.unsplash.com/photo-1562322140-8baeececf3df?q=80&w=2000&auto=format&fit=crop">
+            <source src="https://videos.pexels.com/video-files/3997633/3997633-uhd_2560_1440_30fps.mp4" type="video/mp4">
+          </video>
+          <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+          <h1 class="split-reveal">
+            <span>Sofisticação</span> <em class="italic-serif">editorial</em><br>
+            <span>encontra o</span><br>
+            <span>cuidado</span> <em class="italic-serif">artesanal.</em>
+          </h1>
+          <p class="split-reveal delay-1">Uma curadoria de beleza em Barreiras/BA, onde realçamos sua essência em uma experiência imersiva e exclusiva.</p>
+          <div class="hero-actions split-reveal delay-2">
+            <button class="btn-primary magnetic" data-strength="50">Reserve seu momento</button>
+            <a href="#servicos" class="link-secondary magnetic" data-strength="20">Conhecer serviços</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Filosofia (A Pausa) - Scroll Scrubbing -->
+      <section class="philosophy">
+        <div class="philosophy-content">
+          <h2 class="scrub-text" data-scrub>
+            A beleza começa no momento em que você decide cuidar de si.
+          </h2>
+          <div class="philosophy-tags">
+            <span class="tag split-reveal">Atendimento Personalizado</span>
+            <span class="tag split-reveal delay-1">Ambiente Exclusivo</span>
+            <span class="tag split-reveal delay-2">Assinatura Sob Agenda</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Serviços (Chapters) - Focus Mode & 3D Tilt -->
+      <section id="servicos" class="services">
+        <div class="section-header split-reveal">
+          <span class="section-label">O Catálogo</span>
+          <h2>Diferenciais da Casa</h2>
+        </div>
+        
+        <div class="services-list" id="services-list">
+          
+          <article class="service-row hover-target" data-cursor-expand="true">
+            <div class="service-number">I</div>
+            <div class="service-info">
+              <h3>Cabelo</h3>
+              <p>Do corte assinado à cor personalizada — leitura visagista e produtos de alta performance.</p>
+            </div>
+            <div class="service-action">
+              <span>R$ 120</span>
+            </div>
+            <div class="service-image-hover tilt-element">
+              <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?q=80&w=800&auto=format&fit=crop" alt="Cabelo">
+            </div>
+          </article>
+
+          <article class="service-row hover-target" data-cursor-expand="true">
+            <div class="service-number">II</div>
+            <div class="service-info">
+              <h3>Terapia Capilar</h3>
+              <p>Protocolo terapêutico que diagnostica couro cabeludo e fibra capilar para devolver equilíbrio.</p>
+            </div>
+            <div class="service-action">
+              <span>R$ 180</span>
+            </div>
+            <div class="service-image-hover tilt-element">
+              <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?q=80&w=800&auto=format&fit=crop" alt="Terapia Capilar">
+            </div>
+          </article>
+
+          <article class="service-row hover-target" data-cursor-expand="true">
+            <div class="service-number">III</div>
+            <div class="service-info">
+              <h3>Cílios</h3>
+              <p>Extensões fio a fio aplicadas com precisão de ourives — do natural ao dramatismo.</p>
+            </div>
+            <div class="service-action">
+              <span>R$ 150</span>
+            </div>
+            <div class="service-image-hover tilt-element">
+              <img src="https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?q=80&w=800&auto=format&fit=crop" alt="Cílios">
+            </div>
+          </article>
+
+          <article class="service-row hover-target" data-cursor-expand="true">
+            <div class="service-number">IV</div>
+            <div class="service-info">
+              <h3>Sobrancelha</h3>
+              <p>Mapeamento facial com finalização em henna ou brow lamination.</p>
+            </div>
+            <div class="service-action">
+              <span>R$ 60</span>
+            </div>
+            <div class="service-image-hover tilt-element">
+              <img src="https://images.unsplash.com/photo-1620052737603-5188bfb51d8b?q=80&w=800&auto=format&fit=crop" alt="Sobrancelha">
+            </div>
+          </article>
+
+          <article class="service-row hover-target" data-cursor-expand="true">
+            <div class="service-number">V</div>
+            <div class="service-info">
+              <h3>Unhas</h3>
+              <p>Manicure e pedicure com técnica meticulosa — cutilagem cuidadosa e blindagem.</p>
+            </div>
+            <div class="service-action">
+              <span>R$ 70</span>
+            </div>
+            <div class="service-image-hover tilt-element">
+              <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?q=80&w=800&auto=format&fit=crop" alt="Unhas">
+            </div>
+          </article>
+
+          <article class="service-row hover-target" data-cursor-expand="true">
+            <div class="service-number">VI</div>
+            <div class="service-info">
+              <h3>Maquiagem</h3>
+              <p>Da make social ao dia da noiva — técnica e produtos de alta cobertura.</p>
+            </div>
+            <div class="service-action">
+              <span>R$ 170</span>
+            </div>
+            <div class="service-image-hover tilt-element">
+              <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=800&auto=format&fit=crop" alt="Maquiagem">
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Especialistas -->
+      <section id="especialistas" class="experts">
+        <div class="section-header split-reveal">
+          <span class="section-label">A Essência</span>
+          <h2>Beleza que acolhe</h2>
+          <p>As co-fundadoras que constroem resultados duradouros.</p>
+        </div>
+        
+        <div class="experts-grid">
+          <div class="expert-card split-reveal hover-target">
+            <div class="expert-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?q=80&w=800&auto=format&fit=crop" alt="Vanessa Xavier">
+            </div>
+            <div class="expert-info">
+              <span class="expert-role">Co-fundadora · Especialista em coloração</span>
+              <h3>Vanessa Xavier</h3>
+              <p>Há 15 anos, transforma o jeito como suas clientes se enxergam no espelho. Cor sem fórmulas prontas.</p>
+            </div>
+          </div>
+          
+          <div class="expert-card split-reveal delay-1 hover-target">
+            <div class="expert-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1595959183082-7b570b7e08e2?q=80&w=800&auto=format&fit=crop" alt="Paloma Coutinho">
+            </div>
+            <div class="expert-info">
+              <span class="expert-role">Co-fundadora · Especialista em coloração</span>
+              <h3>Paloma Coutinho</h3>
+              <p>Une técnica editorial e cuidado terapêutico para um cabelo saudável com movimento natural.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Depoimentos (Marquee Angular) -->
+      <section class="testimonials">
+        <div class="marquee-wrapper">
+          <div class="marquee-track">
+            <!-- Duplicated content for infinite scroll -->
+            <div class="marquee-content">
+              <div class="quote-item">“A Vanessa é referência em cor. O loiro que eu procurava há anos.” <span>— Juliana Sampaio</span> <span class="dot">•</span></div>
+              <div class="quote-item">“Resultado tão natural. A Paloma cuida de cada detalhe.” <span>— Mariana Ribeiro</span> <span class="dot">•</span></div>
+              <div class="quote-item">“O melhor para o meu casamento. Me senti a versão mais bonita de mim.” <span>— Camila Duarte</span> <span class="dot">•</span></div>
+              <div class="quote-item">“Sai do estúdio parecendo outra pessoa — no melhor sentido.” <span>— Larissa Andrade</span> <span class="dot">•</span></div>
+            </div>
+            <div class="marquee-content" aria-hidden="true">
+              <div class="quote-item">“A Vanessa é referência em cor. O loiro que eu procurava há anos.” <span>— Juliana Sampaio</span> <span class="dot">•</span></div>
+              <div class="quote-item">“Resultado tão natural. A Paloma cuida de cada detalhe.” <span>— Mariana Ribeiro</span> <span class="dot">•</span></div>
+              <div class="quote-item">“O melhor para o meu casamento. Me senti a versão mais bonita de mim.” <span>— Camila Duarte</span> <span class="dot">•</span></div>
+              <div class="quote-item">“Sai do estúdio parecendo outra pessoa — no melhor sentido.” <span>— Larissa Andrade</span> <span class="dot">•</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      <div class="footer-content split-reveal">
+        <h2>Reserve o seu momento</h2>
+        <p>Escolha a profissional que combina com o serviço.</p>
+        <button class="btn-primary magnetic" data-strength="60">Ver Catálogo Completo</button>
+      </div>
+      <div class="footer-bottom split-reveal delay-2">
+        <div class="brand">Áurea Vellune</div>
+        <div class="credits">Barreiras, BA © 2026</div>
+      </div>
+    </footer>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
